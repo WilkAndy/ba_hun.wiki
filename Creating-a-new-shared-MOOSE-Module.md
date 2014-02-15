@@ -1,4 +1,3 @@
-# Creating a new shared MOOSE Module
 
 **Note:** All code shared within a MOOSE module will be made publicly available. Please do not push any code or information that is export controlled or proprietary in nature.
 
